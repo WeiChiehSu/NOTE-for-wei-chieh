@@ -48,3 +48,15 @@ for i in range(len(x)):
 print("Interaction pairs:",selected_dis_pair)
 print("Interaction distances: ",selected_dis_value)
 print("Number of interacting pairs: ",len(selected_dis_pair))
+
+%runfile 'C:/Users/wei-chieh Su/Downloads/file_test.py' --wdir
+Conditional Search
+[12, 18, 20]
+[1, 3, 5]
+use Conditional Search on the Pairwise Comparison
+[16, 16, 20, 25]
+[[0, 3], [1, 1], [1, 2], [2, 2]]
+Exercise
+Interaction pairs: [[0, 3], [1, 2], [1, 3], [1, 4], [1, 5], [2, 4], [2, 6], [3, 5], [4, 5]]
+Interaction distances:  [np.int64(4), np.int64(5), np.int64(5), np.int64(2), np.int64(3), np.int64(3), np.int64(4), np.int64(2), np.int64(5)]
+Number of interacting pairs:  9

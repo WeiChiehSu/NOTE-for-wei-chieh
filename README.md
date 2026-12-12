@@ -1,2 +1,2 @@
 # NOTE-for-wei-chieh
-physics note and python partice file
+physics note and python practice file
